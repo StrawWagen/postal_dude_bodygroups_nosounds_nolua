@@ -1,0 +1,9 @@
+vertexlitgeneric
+{
+$baseTexture "models\postal2\dude\Dude_Doctor_Diff"
+$lightwarptexture "models\postal2\dude\clothes_wrp"
+$nodecal 1
+$ambientocclusion 1
+$nocull 1
+$translucent 1
+}

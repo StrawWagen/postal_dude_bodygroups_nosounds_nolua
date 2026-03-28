@@ -1,0 +1,8 @@
+vertexlitgeneric
+{
+$baseTexture "models\postal2\dude\Dude_Head_3_Diff"
+$lightwarptexture "models\postal2\dude\Base_M_caucasian_wrp"
+$nodecal 1
+$ambientocclusion 1
+$nocull 1
+}
